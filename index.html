@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- =====================================================
+       METADATOS
+       Nombre visible / marca: Hegel Arles Quispe Limachi
+       Autor técnico (meta): Moises Alejandro Choque Choque
+       ===================================================== -->
+  <title>Hegel Arles Quispe Limachi | Asesoría Inmobiliaria en Video — TikTok & WhatsApp</title>
+  <meta name="description" content="Hegel Arles Quispe Limachi — Asesoría inmobiliaria clara y directa. Videos reales en TikTok y respuesta por WhatsApp en La Paz y El Alto.">
+  <meta name="author" content="Moises Alejandro Choque Choque">
+  <meta name="keywords" content="inmobiliaria, La Paz, El Alto, TikTok, WhatsApp, comprar casa, alquiler, anticrético, Hegel Quispe">
+
+  <!-- Open Graph (compartir en redes) -->
+  <meta property="og:title" content="Hegel Arles Quispe Limachi | Asesoría Inmobiliaria">
+  <meta property="og:description" content="Decisiones inmobiliarias claras, contadas frente a cámara. Videos en TikTok y respuesta directa por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_BO">
+
+  <!-- Tipografías: Instrument Serif (editorial) + Plus Jakarta Sans (limpia) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS vía CDN + tokens de diseño -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tokens de diseño: blanco, superficie, tinta, terracota
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Instrument Serif', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#FFFFFF',
+            surface: '#F9F9F8',
+            ink: {
+              DEFAULT: '#111111',
+              soft: '#666666',
+              muted: '#8E8E8E'
+            },
+            line: '#EAEAEA',
+            terracotta: {
+              DEFAULT: '#D96B43',
+              hover: '#C15832',
+              tint: 'rgba(217, 107, 67, 0.09)'
+            }
+          },
+          boxShadow: {
+            'air': '0 20px 50px -20px rgba(17, 17, 17, 0.08)',
+            'float': '0 14px 30px -8px rgba(17, 17, 17, 0.14)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- CSS personalizado (animaciones, glass, video) -->
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="selection:bg-terracotta selection:text-white font-sans">
+
+  <!-- ========== 1. CABECERA STICKY ========== -->
+  <header class="sticky top-0 z-40 glass-bar border-b border-line">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-baseline gap-2 group" aria-label="Inicio — Hegel Arles Quispe Limachi">
+        <span class="font-sans font-bold text-base sm:text-lg tracking-tight text-ink">
+          HEGEL QUISPE
+        </span>
+        <span class="w-2 h-2 rounded-full bg-terracotta inline-block transition-transform group-hover:scale-125" aria-hidden="true"></span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-ink-soft" aria-label="Navegación principal">
+        <a href="#videos-tiktok" class="hover:text-ink transition-colors">Videos TikTok</a>
+        <a href="#intencion-rapida" class="hover:text-ink transition-colors">Ir a WhatsApp</a>
+        <a href="#oportunidades" class="hover:text-ink transition-colors">Oportunidades</a>
+        <a href="#marca-personal" class="hover:text-ink transition-colors">Sobre Hegel</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://www.tiktok.com/@hegel.bienes.race?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer"
+           class="px-3.5 py-2 rounded-full border border-line hover:border-ink text-xs font-medium text-ink transition-colors flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-terracotta" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+          <span>TikTok</span>
+        </a>
+        <button type="button" onclick="openWhatsAppDrawer()"
+                class="px-4 py-2 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-xs font-semibold transition-colors cursor-pointer">
+          WhatsApp
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== 2. HERO ========== -->
+    <section class="max-w-5xl mx-auto px-5 sm:px-8 pt-14 sm:pt-20 pb-16 sm:pb-24" aria-labelledby="hero-title">
+      <div class="max-w-3xl space-y-6 reveal is-shown">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-line text-xs text-ink-soft">
+          <span class="w-1.5 h-1.5 rounded-full bg-terracotta" aria-hidden="true"></span>
+          <span>Videos reales en TikTok • Respuesta directa por WhatsApp</span>
+        </div>
+
+        <h1 id="hero-title" class="font-serif text-5xl sm:text-7xl text-ink leading-[1.02] tracking-tight">
+          Decisiones inmobiliarias <span class="italic text-terracotta">claras</span>, contadas frente a cámara.
+        </h1>
+
+        <p class="font-sans text-base sm:text-lg text-ink-soft leading-relaxed max-w-2xl">
+          Soy <strong>Hegel Arles Quispe Limachi</strong>. Estoy construyendo mi camino en el rubro inmobiliario mostrando lo que nadie te explica con calma: números reales, papeles en orden y opciones honestas en La Paz y El Alto. Si viste uno de mis videos o buscas espacio, hablemos directo.
+        </p>
+
+        <div class="pt-2 flex flex-wrap items-center gap-3.5">
+          <a href="#intencion-rapida"
+             class="px-6 py-3.5 rounded-full bg-ink hover:bg-terracotta text-white text-sm font-semibold transition-colors duration-300 inline-flex items-center gap-2">
+            <span>Preparar mensaje de WhatsApp</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#videos-tiktok"
+             class="px-6 py-3.5 rounded-full bg-surface hover:bg-line/60 border border-line text-ink text-sm font-medium transition-colors duration-300">
+            Explorar videos cortos
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. GALERÍA DE VIDEOS ========== -->
+    <section id="videos-tiktok" class="border-t border-line bg-surface/70" aria-labelledby="videos-title">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-terracotta mb-2">
+              Galería Video-First • Formato Vertical
+            </p>
+            <h2 id="videos-title" class="font-serif text-4xl sm:text-5xl text-ink leading-none">
+              Tips rápidos antes de mover ficha
+            </h2>
+          </div>
+          <p class="text-sm text-ink-soft max-w-sm">
+            Elige un video para reproducirlo, leer el resumen clave y enviar tu consulta al WhatsApp de Hegel con contexto.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start reveal">
+
+          <div class="lg:col-span-5 flex flex-col items-center">
+            <div class="w-full max-w-[320px] aspect-[9/16] rounded-3xl overflow-hidden bg-ink relative border border-line shadow-air select-none">
+
+              <img id="tv-poster"
+                   src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=85"
+                   alt="Video vertical de Hegel Quispe sobre comprar inmueble"
+                   class="w-full h-full object-cover transition-all duration-500"
+                   onerror="this.src='https://placehold.co/450x800/111111/FFFFFF?text=TikTok+Hegel+Quispe'">
+
+              <!-- Etiqueta <video> real para archivos .webm / .mp4 -->
+              <video id="tv-video"
+                     class="video-player absolute inset-0 hidden"
+                     playsinline
+                     preload="metadata"
+                     poster="">
+                Tu navegador no soporta la etiqueta video.
+              </video>
+
+              <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black/85 pointer-events-none"></div>
+
+              <div class="absolute top-4 left-4 right-4 flex items-center justify-between z-10">
+                <span id="tv-category-pill" class="px-3 py-1 rounded-full bg-white/95 text-ink text-[11px] font-semibold">
+                  Comprar • 0:48
+                </span>
+                <div id="tv-equalizer" class="is-paused flex items-end gap-1 h-4 px-2.5 py-1 rounded-full bg-black/50 backdrop-blur-sm">
+                  <span class="eq-dot w-[2.5px] bg-terracotta rounded-full"></span>
+                  <span class="eq-dot w-[2.5px] bg-white rounded-full"></span>
+                  <span class="eq-dot w-[2.5px] bg-terracotta rounded-full"></span>
+                </div>
+              </div>
+
+              <button type="button" onclick="toggleMainVideoPlay()" id="tv-center-btn"
+                      aria-label="Reproducir o pausar video"
+                      class="absolute inset-0 w-full h-full flex items-center justify-center z-10 cursor-pointer group">
+                <span class="w-14 h-14 rounded-full bg-terracotta group-hover:bg-terracotta-hover text-white flex items-center justify-center shadow-float transition-transform group-hover:scale-105">
+                  <svg id="tv-icon-play" class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M8 5v14l11-7z"/>
+                  </svg>
+                  <svg id="tv-icon-pause" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                  </svg>
+                </span>
+              </button>
+
+              <div class="absolute bottom-4 left-4 right-4 z-20 space-y-3">
+                <div class="p-3.5 rounded-2xl bg-black/65 backdrop-blur-md border border-white/15">
+                  <p class="text-[10px] uppercase tracking-wider text-terracotta font-semibold mb-1">
+                    Gancho del video
+                  </p>
+                  <p id="tv-hook" class="text-xs sm:text-sm font-medium text-white leading-snug">
+                    "No des un peso de adelanto sin pedir estos 3 papeles primero."
+                  </p>
+                </div>
+
+                <div class="w-full h-1 rounded-full bg-white/25 overflow-hidden">
+                  <div id="tv-progress" class="h-full bg-terracotta w-0 transition-all duration-150"></div>
+                </div>
+
+                <div class="flex items-center justify-between text-[11px] text-white/85 px-0.5">
+                  <span id="tv-status-label">Toca para reproducir</span>
+                  <button type="button" onclick="cycleNextVideo()" class="underline hover:text-terracotta transition-colors cursor-pointer">
+                    Siguiente video →
+                  </button>
+                </div>
+
+                <a id="tv-tiktok-link" href="#" target="_blank" rel="noopener noreferrer"
+                   class="hidden block text-center text-[11px] text-white/90 underline hover:text-terracotta">
+                  Ver en TikTok ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5">
+
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar videos por tema">
+              <button type="button" onclick="filterVideos('todos')" id="filter-todos"
+                      class="px-4 py-2 rounded-full text-xs font-semibold bg-ink text-white transition-colors cursor-pointer">
+                Todos los videos
+              </button>
+              <button type="button" onclick="filterVideos('comprar')" id="filter-comprar"
+                      class="px-4 py-2 rounded-full text-xs font-medium bg-white hover:bg-line/50 border border-line text-ink transition-colors cursor-pointer">
+                Comprar
+              </button>
+              <button type="button" onclick="filterVideos('alquilar')" id="filter-alquilar"
+                      class="px-4 py-2 rounded-full text-xs font-medium bg-white hover:bg-line/50 border border-line text-ink transition-colors cursor-pointer">
+                Alquilar
+              </button>
+              <button type="button" onclick="filterVideos('vender')" id="filter-vender"
+                      class="px-4 py-2 rounded-full text-xs font-medium bg-white hover:bg-line/50 border border-line text-ink transition-colors cursor-pointer">
+                Vender / Anticrético
+              </button>
+            </div>
+
+            <div id="video-playlist" class="space-y-3" role="list" aria-label="Lista de videos"></div>
+
+            <article class="p-5 sm:p-6 rounded-2xl bg-white border border-line space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-terracotta">
+                  Resumen del clip seleccionado
+                </span>
+                <span id="tv-duration-badge" class="text-xs text-ink-soft font-medium">
+                  Duración: 0:48
+                </span>
+              </div>
+
+              <h3 id="tv-title" class="font-sans font-bold text-lg text-ink">
+                3 papeles obligatorios antes de dar arras
+              </h3>
+              <p id="tv-summary" class="text-sm text-ink-soft leading-relaxed">
+                Revisa Folio Real reciente, ausencia de gravámenes e impuestos anuales al día antes de firmar cualquier documento de reserva.
+              </p>
+
+              <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                <button type="button" onclick="sendVideoContextToWhatsApp()"
+                        class="px-5 py-3 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-xs sm:text-sm font-semibold transition-colors inline-flex items-center justify-center gap-2 cursor-pointer">
+                  <span>Preguntar a Hegel sobre este video en WhatsApp</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+                <button type="button" onclick="previewCurrentVideoWhatsApp()"
+                        class="px-4 py-3 rounded-full bg-surface hover:bg-line/60 border border-line text-xs font-medium text-ink transition-colors cursor-pointer">
+                  Ver mensaje prellenado
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. SELECTOR DE INTENCIÓN + FORMULARIO ========== -->
+    <section id="intencion-rapida" class="border-t border-line bg-white" aria-labelledby="intent-title">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+
+        <div class="max-w-2xl space-y-3 mb-10 reveal">
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-terracotta">
+            Conversación Directa • Sin Formularios Largos
+          </p>
+          <h2 id="intent-title" class="font-serif text-4xl sm:text-5xl text-ink leading-none">
+            Elige qué necesitas y te armo el mensaje
+          </h2>
+          <p class="text-sm sm:text-base text-ink-soft leading-relaxed">
+            Toca tu intención para actualizar al instante el mensaje listo para enviar al WhatsApp de Hegel. Puedes añadir tu zona o presupuesto si gustas.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-8 reveal" role="group" aria-label="Selector rápido de intención">
+          <button type="button" onclick="selectIntent('comprar')" id="intent-comprar"
+                  class="intent-btn p-4 rounded-2xl border-2 border-terracotta bg-terracotta-tint text-left transition-all cursor-pointer">
+            <span class="block text-xs font-bold uppercase tracking-wider text-terracotta mb-1">01</span>
+            <span class="block font-sans font-semibold text-sm text-ink">Busco comprar</span>
+            <span class="block text-xs text-ink-soft mt-1">Vivienda o inversión</span>
+          </button>
+
+          <button type="button" onclick="selectIntent('alquilar')" id="intent-alquilar"
+                  class="intent-btn p-4 rounded-2xl border border-line bg-surface hover:border-ink/40 text-left transition-all cursor-pointer">
+            <span class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1">02</span>
+            <span class="block font-sans font-semibold text-sm text-ink">Busco alquilar</span>
+            <span class="block text-xs text-ink-soft mt-1">Depa, casa o local</span>
+          </button>
+
+          <button type="button" onclick="selectIntent('vender')" id="intent-vender"
+                  class="intent-btn p-4 rounded-2xl border border-line bg-surface hover:border-ink/40 text-left transition-all cursor-pointer">
+            <span class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1">03</span>
+            <span class="block font-sans font-semibold text-sm text-ink">Quiero vender o dar en anticrético/administración</span>
+            <span class="block text-xs text-ink-soft mt-1">Difusión y acompañamiento</span>
+          </button>
+
+          <button type="button" onclick="selectIntent('tiktok')" id="intent-tiktok"
+                  class="intent-btn p-4 rounded-2xl border border-line bg-surface hover:border-ink/40 text-left transition-all cursor-pointer">
+            <span class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1">04</span>
+            <span class="block font-sans font-semibold text-sm text-ink">Solo vengo de TikTok a preguntar</span>
+            <span class="block text-xs text-ink-soft mt-1">Duda de un video o tip</span>
+          </button>
+        </div>
+
+        <div class="rounded-3xl bg-surface border border-line p-6 sm:p-8 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+
+            <div class="lg:col-span-5 space-y-4">
+              <div>
+                <label for="intent-name" class="block text-xs font-semibold text-ink mb-1.5">
+                  Tu nombre (opcional)
+                </label>
+                <input type="text" id="intent-name" oninput="refreshIntentMessage()"
+                       placeholder="Ej. Valeria"
+                       class="w-full h-11 px-3.5 rounded-xl bg-white border border-line text-sm text-ink placeholder-ink-muted focus:outline-none focus:border-terracotta transition-colors"
+                       autocomplete="name">
+              </div>
+
+              <div>
+                <label for="intent-note" class="block text-xs font-semibold text-ink mb-1.5">
+                  Zona, presupuesto o detalle del video (opcional)
+                </label>
+                <input type="text" id="intent-note" oninput="refreshIntentMessage()"
+                       placeholder="Ej. Sopocachi / hasta $95k o el video de papeles"
+                       class="w-full h-11 px-3.5 rounded-xl bg-white border border-line text-sm text-ink placeholder-ink-muted focus:outline-none focus:border-terracotta transition-colors">
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold text-ink">Mensaje listo para WhatsApp</span>
+                <span id="copy-feedback" class="text-xs font-medium text-terracotta opacity-0 transition-opacity">
+                  ✓ Copiado al portapapeles
+                </span>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-line text-sm text-ink leading-relaxed min-h-[96px] flex items-center" id="live-wa-preview" role="status" aria-live="polite">
+                Hola Hegel, vi tu perfil y busco comprar una propiedad. ¿Podemos conversar?
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3">
+                <button type="button" onclick="launchIntentWhatsApp()"
+                        class="flex-1 py-3.5 px-6 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-sm font-semibold transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                  <span>Enviar por WhatsApp</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+                <button type="button" onclick="copyIntentMessage()"
+                        class="py-3.5 px-5 rounded-full bg-white hover:bg-line/50 border border-line text-xs font-semibold text-ink transition-colors cursor-pointer">
+                  Copiar texto
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. OPORTUNIDADES ========== -->
+    <section id="oportunidades" class="border-t border-line bg-surface/70" aria-labelledby="oportunidades-title">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-terracotta mb-2">
+              Cartera Inicial • Curada con Criterio
+            </p>
+            <h2 id="oportunidades-title" class="font-serif text-4xl sm:text-5xl text-ink leading-none">
+              Oportunidades destacadas
+            </h2>
+          </div>
+          <p class="text-sm text-ink-soft max-w-sm">
+            Pocas opciones, revisadas de primera mano. Si buscas algo distinto, te aviso cuando entre.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+
+          <article class="rounded-3xl bg-white border border-line overflow-hidden flex flex-col justify-between hover:border-ink/30 transition-colors">
+            <div>
+              <div class="aspect-[16/10] bg-surface overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85"
+                     alt="Departamento luminoso en Sopocachi"
+                     class="w-full h-full object-cover"
+                     onerror="this.src='https://placehold.co/800x500/F9F9F8/111111?text=Departamento+Sopocachi'">
+                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 text-[11px] font-semibold text-ink">
+                  Disponible
+                </span>
+              </div>
+              <div class="p-6 space-y-2.5">
+                <div class="flex items-center justify-between text-xs text-ink-soft">
+                  <span>Sopocachi • La Paz</span>
+                  <span>112 m² • 3 Dorm.</span>
+                </div>
+                <h3 class="font-sans font-bold text-lg text-ink">Departamento Soleado con Parqueo</h3>
+                <p class="text-sm text-ink-soft leading-relaxed">
+                  Buena iluminación natural, acceso cómodo y documentación revisada para compra directa o crédito.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-4 border-t border-line flex items-center justify-between gap-3">
+              <div>
+                <span class="block text-[11px] text-ink-muted">Referencia</span>
+                <span class="font-sans font-bold text-lg text-ink">$116,000 USD</span>
+              </div>
+              <button type="button" onclick="askPropertyWhatsApp('Departamento Soleado en Sopocachi ($116,000 USD)')"
+                      class="px-4 py-2.5 rounded-full bg-ink hover:bg-terracotta text-white text-xs font-semibold transition-colors cursor-pointer">
+                Consultar por WhatsApp
+              </button>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-white border border-line overflow-hidden flex flex-col justify-between hover:border-ink/30 transition-colors">
+            <div>
+              <div class="aspect-[16/10] bg-surface overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+                     alt="Departamento práctico en Obrajes"
+                     class="w-full h-full object-cover"
+                     onerror="this.src='https://placehold.co/800x500/F9F9F8/111111?text=Suite+Obrajes'">
+                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 text-[11px] font-semibold text-terracotta">
+                  Alquiler / Anticrético
+                </span>
+              </div>
+              <div class="p-6 space-y-2.5">
+                <div class="flex items-center justify-between text-xs text-ink-soft">
+                  <span>Obrajes • Zona Sur</span>
+                  <span>68 m² • 2 Dorm.</span>
+                </div>
+                <h3 class="font-sans font-bold text-lg text-ink">Departamento Práctico Cerca a Av. Principal</h3>
+                <p class="text-sm text-ink-soft leading-relaxed">
+                  Ideal para pareja o trabajo remoto, con transporte fluido y condiciones claras desde el día uno.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-4 border-t border-line flex items-center justify-between gap-3">
+              <div>
+                <span class="block text-[11px] text-ink-muted">Alquiler / Anticrético</span>
+                <span class="font-sans font-bold text-lg text-ink">Bs. 3,400 / mes</span>
+              </div>
+              <button type="button" onclick="askPropertyWhatsApp('Departamento Práctico en Obrajes (Bs. 3,400/mes)')"
+                      class="px-4 py-2.5 rounded-full bg-ink hover:bg-terracotta text-white text-xs font-semibold transition-colors cursor-pointer">
+                Consultar por WhatsApp
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. MARCA PERSONAL ========== -->
+    <section id="marca-personal" class="border-t border-line bg-white" aria-labelledby="marca-title">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center reveal">
+
+          <div class="md:col-span-4">
+            <div class="aspect-[4/5] rounded-3xl overflow-hidden bg-surface border border-line">
+              <img src="assets/imagenes/hegel.png"
+                   alt="Hegel Arles Quispe Limachi — Asesor inmobiliario cercano y transparente"
+                   class="w-full h-full object-cover object-top"
+                   onerror="this.src='https://placehold.co/500x625/F9F9F8/111111?text=Hegel+Quispe'">
+            </div>
+          </div>
+
+          <div class="md:col-span-8 space-y-5">
+            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-terracotta">
+              Marca Personal • Trato Directo
+            </p>
+            <h2 id="marca-title" class="font-serif text-4xl sm:text-5xl text-ink leading-[1.06]">
+              Empiezo construyendo confianza, no promesas vacías.
+            </h2>
+            <p class="text-sm sm:text-base text-ink-soft leading-relaxed">
+              En mis videos de TikTok comparto lo que voy aprendiendo y viendo en el terreno real. Prefiero decirte con honestidad si un inmueble no te conviene antes que apurarte a cerrar algo que no encaja contigo.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+              <div class="p-4 rounded-2xl bg-surface border border-line">
+                <p class="font-sans font-bold text-sm text-ink">Lenguaje claro</p>
+                <p class="text-xs text-ink-soft mt-1">Sin rodeos ni tecnicismos complicados.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-surface border border-line">
+                <p class="font-sans font-bold text-sm text-ink">Atención cercana</p>
+                <p class="text-xs text-ink-soft mt-1">Hablas directamente conmigo por WhatsApp.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-surface border border-line">
+                <p class="font-sans font-bold text-sm text-ink">Paso transparente</p>
+                <p class="text-xs text-ink-soft mt-1">Revisamos juntos datos y papeles.</p>
+              </div>
+            </div>
+
+            <div class="pt-3 flex flex-wrap items-center gap-3">
+              <a href="https://www.tiktok.com/@hegel.bienes.race?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer"
+                 class="px-5 py-2.5 rounded-full border border-line hover:border-ink text-xs font-semibold text-ink transition-colors">
+                Seguir en TikTok ↗
+              </a>
+              <button type="button" onclick="openWhatsAppDrawer('Hola Hegel, me gustó tu forma de explicar las cosas y quería saludarte.')"
+                      class="px-5 py-2.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-xs font-semibold transition-colors cursor-pointer">
+                Escribir por WhatsApp →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== 7. PIE DE PÁGINA ========== -->
+  <footer class="border-t border-line bg-surface">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-soft">
+      <div>
+        <p class="font-sans font-semibold text-ink">Hegel Arles Quispe Limachi</p>
+        <p class="text-ink-muted mt-0.5">Asesoría Inmobiliaria • TikTok & WhatsApp</p>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">TikTok</a>
+        <button type="button" onclick="openWhatsAppDrawer()" class="hover:text-ink transition-colors cursor-pointer">WhatsApp</button>
+        <span class="text-ink-muted">© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <button type="button" onclick="openWhatsAppDrawer()" aria-label="Abrir WhatsApp de Hegel Quispe"
+          class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-ink hover:bg-terracotta text-white shadow-float flex items-center gap-2.5 text-xs font-semibold transition-colors duration-300 cursor-pointer">
+    <span class="w-2 h-2 rounded-full bg-terracotta" aria-hidden="true"></span>
+    <svg class="w-4 h-4 text-terracotta" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </button>
+
+  <!-- Modal de WhatsApp -->
+  <div id="wa-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="wa-modal-title">
+    <div class="bg-white border border-line rounded-3xl max-w-md w-full p-6 space-y-5 shadow-air">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-terracotta">
+            WhatsApp Directo • Hegel Quispe
+          </p>
+          <h3 id="wa-modal-title" class="font-sans font-bold text-lg text-ink mt-0.5">
+            Mensaje listo para enviar
+          </h3>
+        </div>
+        <button type="button" onclick="closeWhatsAppDrawer()" aria-label="Cerrar"
+                class="w-8 h-8 rounded-full bg-surface hover:bg-line text-ink text-xs font-semibold flex items-center justify-center cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <div>
+        <label for="modal-wa-textarea" class="block text-xs font-medium text-ink-soft mb-1.5">
+          Puedes editarlo antes de abrir WhatsApp:
+        </label>
+        <textarea id="modal-wa-textarea" rows="4"
+                  class="w-full p-3.5 rounded-2xl bg-surface border border-line text-sm text-ink leading-relaxed focus:outline-none focus:border-terracotta"></textarea>
+      </div>
+
+      <div id="modal-wa-status" class="hidden p-3 rounded-xl bg-terracotta-tint border border-terracotta/30 text-xs text-ink font-medium">
+        Mensaje preparado. Se abrirá WhatsApp en una pestaña nueva o puedes copiarlo aquí mismo.
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-2.5">
+        <button type="button" onclick="openExternalWhatsAppFromModal()"
+                class="flex-1 py-3 px-4 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer">
+          Abrir WhatsApp ahora ↗
+        </button>
+        <button type="button" onclick="copyModalWhatsApp()"
+                class="py-3 px-4 rounded-full bg-surface hover:bg-line border border-line text-xs font-semibold text-ink transition-colors cursor-pointer">
+          Copiar texto
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (orden importante) -->
+  <script src="js/config.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/intent-form.js"></script>
+  <script src="js/video-gallery.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
