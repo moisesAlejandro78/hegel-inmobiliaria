@@ -7,15 +7,15 @@ Landing page mobile-first para asesoría inmobiliaria con videos (TikTok + WebM 
 
 ## Estructura de carpetas
 Hegel-inmobiliaria/
-├── index.html
-├── css/
-│   └── custom.css
-├── js/
-│   ├── config.js
-│   ├── whatsapp.js
-│   ├── intent-form.js
-│   ├── video-gallery.js
-│   └── main.js
-└── assets/
+**├── index.html
+**├── css/
+**│   └── custom.css
+**├── js/
+**│   ├── config.js
+**│   ├── whatsapp.js
+**│   ├── intent-form.js
+**│   ├── video-gallery.js
+**│   └── main.js
+**└── assets/
     ├── videos/
     └── images/
